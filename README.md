@@ -70,3 +70,30 @@
 
 [3.8.](https://github.com/kuroniil/KubernetesSubmissions/tree/3.8/.github/workflows)
 
+### 3.9 - DBaaS vs DIY
+
+Pros of DBaaS
+
+- Less work on initial configurations
+- Less work on maintenance
+- Automated backups integrated
+- Easier to use overall
+
+Cons of DBaas
+
+- Higher costs
+- Less freedom of configuration
+- Being tied to the product ecosystem
+
+Pros of DIY
+
+- Lower costs
+- More freedom in configurations
+- Easier to change platform
+
+Cons of DIY
+
+- More work in initial configurations
+- More work on maintenance
+- No automated backups built into the product
+- Overall increased usage difficulty
