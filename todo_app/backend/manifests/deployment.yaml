@@ -29,7 +29,6 @@ spec:
                   key: DB_URL
           resources:
             requests:
-              storage: 100Mi
               memory: 50Mi
               cpu: 1m
             limits:
