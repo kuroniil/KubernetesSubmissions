@@ -1,8 +1,11 @@
 #!/usr/bin/env bash
 set -e
 
+echo "start of script"
+
 if [ $DB_URL ]
 then
+  echo "db url exists"
   pg_dump -v $DB_URL > /usr/src/app/backup.sql
 
   ACCESS_TOKEN=$(gcloud auth application-default print-access-token)
