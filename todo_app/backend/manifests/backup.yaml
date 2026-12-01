@@ -11,7 +11,7 @@ spec:
           restartPolicy: Never
           containers:
             - name: backup
-              image: kuroniil2/backup:3.0
+              image: kuroniil2/backup:4.0
               env:
                 - name: GOOGLE_APPLICATION_CREDENTIALS
                   value: /var/secrets/google/key.json
