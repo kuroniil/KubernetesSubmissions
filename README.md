@@ -97,3 +97,5 @@ Cons of DIY
 - More work on maintenance
 - No automated backups built into the product
 - Overall increased usage difficulty
+
+[3.10.](https://github.com/kuroniil/KubernetesSubmissions/tree/3.10/todo_app)
