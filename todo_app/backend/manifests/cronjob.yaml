@@ -12,9 +12,3 @@ spec:
           containers:
             - name: gen-todo
               image: kuroniil2/generate-todo:5.0
-              env:
-                - name: DB_URL
-                  valueFrom:
-                    secretKeyRef:
-                      name: postgres-db-url
-                      key: DB_URL
