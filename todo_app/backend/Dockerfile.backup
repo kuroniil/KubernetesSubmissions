@@ -3,7 +3,7 @@ FROM google/cloud-sdk:slim
 WORKDIR /usr/src/app
 
 RUN apt-get update \
-    && apt-get install -y postgresql-client curl \
+    && apt-get install -y postgresql-client-17 curl \
     && rm -rf /var/lib/apt/lists/*
 
 COPY backup.sh .
