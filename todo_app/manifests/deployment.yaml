@@ -36,3 +36,11 @@ spec:
                 configMapKeyRef:
                   name: todo-app-config
                   key: IMAGE_API_URL
+          resources:
+            requests:
+              storage: 100Mi
+              memory: 50Mi
+              cpu: 1m
+            limits:
+              memory: 150Mi
+              cpu: 150m
