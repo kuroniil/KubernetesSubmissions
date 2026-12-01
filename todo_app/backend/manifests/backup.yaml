@@ -1,0 +1,25 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: backup
+spec:
+  schedule: "0 0 * * *"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: backup
+              image: kuroniil2/backup:1.0
+              env:
+                - name: GOOGLE_APPLICATION_CREDENTIALS
+                  value: /var/secrets/google/key.json
+      volumeMounts:
+        - name: storage-credentials
+          mountPath: /var/secrets/google
+          readOnly: true
+      volumes:
+        - name: storage-credentials
+          secret:
+            secretName: storage-sa-key

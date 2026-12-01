@@ -11,6 +11,7 @@ resources:
   - manifests/ingress.yaml
   - manifests/middleware.yaml
   - manifests/persistentvolumeclaim.yaml
+  - backend/manifests/backup.yaml
   - backend/manifests/secret.yaml
   - backend/manifests/deployment.yaml
   - backend/manifests/service.yaml
