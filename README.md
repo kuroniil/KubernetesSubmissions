@@ -101,3 +101,9 @@ Cons of DIY
 [3.10.](https://github.com/kuroniil/KubernetesSubmissions/tree/3.10/todo_app)
 
 [3.11.](https://github.com/kuroniil/KubernetesSubmissions/tree/3.11/todo_app)
+
+### 3.12
+
+<img width="735" height="732" alt="image" src="https://github.com/user-attachments/assets/bc61617d-511b-4a69-91e2-eed6221e1205" />
+
+
