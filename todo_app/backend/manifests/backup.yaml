@@ -15,11 +15,11 @@ spec:
               env:
                 - name: GOOGLE_APPLICATION_CREDENTIALS
                   value: /var/secrets/google/key.json
-      volumeMounts:
-        - name: storage-credentials
-          mountPath: /var/secrets/google
-          readOnly: true
-      volumes:
-        - name: storage-credentials
-          secret:
-            secretName: storage-sa-key
+              volumeMounts:
+                - name: storage-credentials
+                  mountPath: /var/secrets/google
+                  readOnly: true
+          volumes:
+            - name: storage-credentials
+              secret:
+                secretName: storage-sa-key
