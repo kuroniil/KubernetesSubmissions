@@ -15,4 +15,10 @@ spec:
     spec:
       containers:
         - name: ping-pong-app
-          image: kuroniil2/ping-pong-app:14.0
+          image: kuroniil2/ping-pong-app:16.0
+          readinessProbe:
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            httpGet:
+              path: /healthz
+              port: 3002

@@ -22,7 +22,7 @@ spec:
           port: 80
       filters:
         - type: URLRewrite
-          URLRewrite:
+          urlRewrite:
             path:
               type: ReplacePrefixMatch
-              ReplacePrefixMatch: /
+              replacePrefixMatch: /

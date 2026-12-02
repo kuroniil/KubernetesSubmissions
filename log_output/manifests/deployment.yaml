@@ -21,7 +21,7 @@ spec:
           emptyDir: {}
       containers:
         - name: log-output
-          image: kuroniil2/log_output:21.0
+          image: kuroniil2/log_output:24.0
           volumeMounts:
             - name: random-string
               mountPath: /usr/src/app/files
@@ -33,6 +33,12 @@ spec:
                 configMapKeyRef:
                   name: log-output-config
                   key: MESSAGE
+          readinessProbe:
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            httpGet:
+              path: /healthz
+              port: 3000
         - name: generate-string
           image: kuroniil2/generate-string:4.0
           volumeMounts:

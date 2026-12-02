@@ -18,6 +18,15 @@ app.get("/", async (request, response) => {
     </pre>`);
 });
 
+app.get("/healthz", async (request, response) => {
+  const res = await fetch("http://ping-pong-app-svc:80/pings");
+  const counter = await res.text();
+  if (counter) {
+    return response.status(200).end();
+  }
+  response.status(500).end();
+});
+
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {

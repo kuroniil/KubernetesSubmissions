@@ -29,14 +29,10 @@ spec:
         name: postgres-data-storage
       spec:
         accessModes: ["ReadWriteOnce"]
+        storageClassName: local-path
         resources:
           requests:
             storage: 100Mi
-            memory: 50Mi
-            cpu: 1m
-          limits:
-            memory: 150Mi
-            cpu: 150m
 
 ---
 apiVersion: v1

@@ -3,7 +3,7 @@ kind: Gateway
 metadata:
   name: my-gateway
 spec:
-  gatewayClassName: gke-l7-global-external-managed
+  gatewayClassName: eg
   listeners:
     - name: http
       protocol: HTTP

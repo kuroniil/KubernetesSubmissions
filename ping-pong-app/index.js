@@ -32,6 +32,13 @@ app.get("/pings", async (request, response) => {
   response.send(`${counter[0].value}`);
 });
 
+app.get("/healthz", async (request, response) => {
+  if (counter !== -1) {
+    return response.status(200).end();
+  }
+  response.status(500).end();
+});
+
 const PORT = process.env.PORT || 3002;
 
 app.listen(PORT, () => {
