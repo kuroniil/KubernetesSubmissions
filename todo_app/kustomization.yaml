@@ -3,14 +3,15 @@ kind: Kustomization
 namespace: project
 images:
   - name: PROJECT/IMAGE
-    newName: kuroniil2/todo_app
+    newName: kuroniil2/todo-app
 resources:
   - manifests/configmap.yaml
   - manifests/deployment.yaml
   - manifests/service.yaml
-  - manifests/ingress.yaml
   - manifests/middleware.yaml
   - manifests/persistentvolumeclaim.yaml
+  - manifests/gateway.yaml
+  - manifests/route.yaml
   - backend/manifests/backup.yaml
   - backend/manifests/secret.yaml
   - backend/manifests/deployment.yaml

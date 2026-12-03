@@ -5,6 +5,8 @@ const { Sequelize, QueryTypes } = require("sequelize");
 async function main() {
   const app = express();
 
+  let isHealthy = true;
+
   app.use(express.json());
   const sequelize = new Sequelize(process.env.DB_URL);
 
@@ -47,6 +49,22 @@ async function main() {
       );
       res.json(newTodo[0]);
     }
+  });
+
+  app.get("/break", async (req, res) => {
+    isHealthy = false;
+    res.status(200).end();
+  });
+
+  app.get("/healthz", async (req, res) => {
+    if (!isHealthy) {
+      return res.status(500).json({ status: "unhealthy" });
+    }
+    return res.status(200).json({ status: "ok" });
+  });
+
+  app.get("/ishealthy", async (req, res) => {
+    return res.status(200).json({ isHealthy: isHealthy });
   });
 
   const PORT = parseInt(process.env.BACKEND_PORT);

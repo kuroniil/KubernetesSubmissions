@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: todo-backend
-          image: kuroniil2/todo-backend:10.0
+          image: kuroniil2/todo-backend:11.0
           env:
             - name: BACKEND_PORT
               valueFrom:
@@ -34,3 +34,9 @@ spec:
             limits:
               memory: 150Mi
               cpu: 150m
+          livenessProbe:
+            initialDelaySeconds: 20
+            periodSeconds: 5
+            httpGet:
+              path: /healthz
+              port: 3003
