@@ -107,3 +107,5 @@ Cons of DIY
 <img width="735" height="732" alt="image" src="https://github.com/user-attachments/assets/bc61617d-511b-4a69-91e2-eed6221e1205" />
 
 [4.1.](https://github.com/kuroniil/KubernetesSubmissions/tree/4.1/log_output)
+
+[4.2.](https://github.com/kuroniil/KubernetesSubmissions/tree/4.2/todo_app)
