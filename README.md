@@ -109,3 +109,8 @@ Cons of DIY
 [4.1.](https://github.com/kuroniil/KubernetesSubmissions/tree/4.1/log_output)
 
 [4.2.](https://github.com/kuroniil/KubernetesSubmissions/tree/4.2/todo_app)
+
+### 4.3
+
+<img width="1844" height="234" alt="image" src="https://github.com/user-attachments/assets/44b736cf-3007-4ea7-b6a8-21b27cbae4c2" />
+
